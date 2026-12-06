@@ -8,6 +8,7 @@ export const navItems: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   // { label: "Experience", anchor: "experiences" },
+  { label: "Speakers", href: "/speakers" },
   { label: "Partners", href: "/partners" },
 ];
 
@@ -165,6 +166,7 @@ export const footerColumns = {
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
     { label: "Experience", anchor: "experiences" },
+    { label: "Speakers", href: "/speakers" },
     { label: "Partner", href: "/partners" },
     { label: "Register", href: "/register" },
   ] as NavItem[],
@@ -175,7 +177,12 @@ export const footerColumns = {
   ],
 };
 
-export type PartnerType = "Institutional Partner" | "Strategic Partner" | "Media Partner";
+export type PartnerType =
+  | "Institutional Partner"
+  | "Strategic Partner"
+  | "Media Partner"
+  | "Creative Partner"
+  | "Community Partner";
 
 export type PartnerLinks = {
   linkedin?: string;
@@ -341,6 +348,48 @@ export const partnerGroups: PartnerGroup[] = [
         tone: "dark",
         fit: "wide",
       },
+      {
+        name: "LearnWay",
+        type: "Institutional Partner",
+        src: "/partners/institutional/learnway.png",
+        tone: "dark",
+        fit: "badge",
+      },
+      {
+        name: "ATIGS Network",
+        type: "Institutional Partner",
+        src: "/partners/institutional/atigs-network.jpg",
+        tone: "light",
+        fit: "badge",
+      },
+      {
+        name: "Women in Blockchain Africa (WIB)",
+        type: "Institutional Partner",
+        src: "/partners/institutional/women-in-blockchain-africa.png",
+        tone: "light",
+        fit: "wide",
+      },
+      {
+        name: "YAFO Institute",
+        type: "Institutional Partner",
+        src: "/partners/institutional/yafo-institute.png",
+        tone: "light",
+        fit: "badge",
+      },
+      {
+        name: "Building Bytes",
+        type: "Institutional Partner",
+        src: "/partners/institutional/building-bytes.png",
+        tone: "light",
+        fit: "wide",
+      },
+      {
+        name: "Ghana Shippers Authority",
+        type: "Institutional Partner",
+        src: "/partners/institutional/ghana-shippers-authority.png",
+        tone: "light",
+        fit: "badge",
+      },
     ],
   },
   {
@@ -397,6 +446,339 @@ export const partnerGroups: PartnerGroup[] = [
         },
         src: "/partners/media/kweku-tech.png",
         tone: "light",
+      },
+      {
+        name: "Bulbling247",
+        type: "Media Partner",
+        src: "/partners/media/bulbling247.png",
+        tone: "light",
+        fit: "wide",
+      },
+      {
+        name: "Business & Financial Times (B&FT)",
+        type: "Media Partner",
+        src: "/partners/media/business-financial-times.png",
+        tone: "light",
+        fit: "badge",
+      },
+    ],
+  },
+  {
+    title: "Creative partners",
+    partners: [
+      {
+        name: "Nook & Cranny Studio",
+        type: "Creative Partner",
+        src: "/partners/creative/nook-and-cranny-studio.png",
+        tone: "light",
+        fit: "wide",
+      },
+    ],
+  },
+  {
+    title: "Community partners",
+    partners: [
+      {
+        name: "Griot Community",
+        type: "Community Partner",
+        src: "/partners/community/griot-community.png",
+        tone: "light",
+        fit: "badge",
+      },
+      {
+        name: "Hills Digixchange",
+        type: "Community Partner",
+        src: "/partners/community/hills-digixchange.jpg",
+        tone: "light",
+        fit: "badge",
+      },
+      {
+        name: "Milan Crypto Community",
+        type: "Community Partner",
+        src: "/partners/community/milan-crypto-community.jpg",
+        tone: "dark",
+        fit: "badge",
+      },
+      {
+        name: "Web3 Agenda",
+        type: "Community Partner",
+        src: "/partners/community/web3-agenda.png",
+        tone: "light",
+        fit: "badge",
+      },
+      {
+        name: "Web3 Society",
+        type: "Community Partner",
+        src: "/partners/community/web3-society.png",
+        tone: "dark",
+        fit: "wide",
+      },
+      {
+        name: "BitSpenda",
+        type: "Community Partner",
+        src: "/partners/community/bitspenda.png",
+        tone: "dark",
+        fit: "badge",
+      },
+      {
+        name: "Clifford Scott",
+        type: "Community Partner",
+        src: "/partners/community/clifford-scott.jpg",
+        tone: "dark",
+        fit: "badge",
+      },
+    ],
+  },
+];
+
+export type SpeakerRole =
+  | "Keynote Speaker"
+  | "MC"
+  | "Speaker"
+  | "Moderator"
+  | "Instructor"
+  | "Facilitator"
+  | "Product Demo";
+
+export type Speaker = {
+  name: string;
+  /** Job title, e.g. "Group Head, Innovation & Strategy". */
+  title: string;
+  org?: string;
+  role: SpeakerRole;
+  /** Session the speaker is on, e.g. "Crypto Panel". */
+  session?: string;
+  topic?: string;
+  src: string;
+  /** "cutout": transparent PNG of a person (sits on the card background, feet to
+   * the bottom edge); "photo": a full-frame portrait that fills the card. */
+  image: "cutout" | "photo";
+};
+
+export type SpeakerGroup = {
+  title: string;
+  speakers: Speaker[];
+};
+
+const TOPIC_CRYPTO = "The State of Crypto in Ghana: Opportunities, Challenges and the Road Ahead";
+const TOPIC_WORK = "The Future of Work in the Age of Blockchain, AI and Digital Innovation";
+const TOPIC_TRADE_FINANCE =
+  "Trade Finance and Tokenization: Unlocking New Opportunities in Digital Assets";
+
+/** Speakers come from the "BCC Speaker & Partner Assets" sheet (Speakers tab) and the
+ * "Confirmed speakers" Drive folder. Only people with a photo are listed. */
+export const speakerGroups: SpeakerGroup[] = [
+  {
+    title: "Keynote and hosts",
+    speakers: [
+      {
+        name: "Philip Kwaw Sebuabe",
+        title: "Head, Virtual Assets Department",
+        org: "Bank of Ghana",
+        role: "Keynote Speaker",
+        session: "Keynote",
+        topic: "The Evolution of Finance: From Traditional Banking to Digital Assets",
+        src: "/speakers/philip-kwaw-sebuabe.webp",
+        image: "cutout",
+      },
+      {
+        name: "Angela Akua Asante",
+        title: "Emcee",
+        role: "MC",
+        src: "/speakers/angela-akua-asante.webp",
+        image: "cutout",
+      },
+      {
+        name: "Amoaning Samuel",
+        title: "MC",
+        role: "MC",
+        src: "/speakers/amoaning-samuel.webp",
+        image: "photo",
+      },
+    ],
+  },
+  {
+    title: "Speakers and facilitators",
+    speakers: [
+      {
+        name: "Joseph Kwesi Mills",
+        title: "Country Lead, Blockchain",
+        role: "Speaker",
+        session: "Crypto Panel",
+        topic: TOPIC_CRYPTO,
+        src: "/speakers/joseph-kwesi-mills.webp",
+        image: "cutout",
+      },
+      {
+        name: "Benjamin Anderson",
+        title: "Entrepreneur",
+        role: "Speaker",
+        session: "Crypto Panel",
+        topic: TOPIC_CRYPTO,
+        src: "/speakers/benjamin-anderson.webp",
+        image: "cutout",
+      },
+      {
+        name: "Nathaniel Dwamena Esq",
+        title: "President",
+        org: "YAFO",
+        role: "Speaker",
+        session: "Crypto Panel",
+        topic: TOPIC_CRYPTO,
+        src: "/speakers/nathaniel-dwamena.webp",
+        image: "cutout",
+      },
+      {
+        name: "Emmanuel Aidoo",
+        title: "Fintech & Web3 Educator",
+        role: "Speaker",
+        session: "Crypto Panel",
+        topic: TOPIC_CRYPTO,
+        src: "/speakers/emmanuel-aidoo.webp",
+        image: "cutout",
+      },
+      {
+        name: "Elorm Ofori",
+        title: "Product Manager",
+        role: "Moderator",
+        session: "Crypto Panel",
+        topic: TOPIC_WORK,
+        src: "/speakers/elorm-ofori.webp",
+        image: "photo",
+      },
+      {
+        name: "Jovells Appiah",
+        title: "Blockchain & AI Engineer",
+        role: "Speaker",
+        session: "Crypto Panel",
+        topic: "Introduction to the Agentic Economy",
+        src: "/speakers/jovells-appiah.webp",
+        image: "cutout",
+      },
+      {
+        name: "Derek Kweku Degbe",
+        title: "Senior Analytics Engineer",
+        org: "Chainalysis",
+        role: "Speaker",
+        session: "Blockchain Panel",
+        topic: TOPIC_WORK,
+        src: "/speakers/derek-kweku-degbe.webp",
+        image: "cutout",
+      },
+      {
+        name: "Prof. Delali Kwasi Dake",
+        title: "Associate Professor of Computing and Information Technology",
+        role: "Speaker",
+        session: "Blockchain Panel",
+        topic: TOPIC_WORK,
+        src: "/speakers/delali-kwasi-dake.webp",
+        image: "cutout",
+      },
+      {
+        name: "Carlos Amoako",
+        title: "Founder and Chief Executive Officer",
+        org: "AlphaVecta Technologies Limited",
+        role: "Speaker",
+        session: "Blockchain Panel",
+        topic: TOPIC_WORK,
+        src: "/speakers/carlos-amoako.webp",
+        image: "cutout",
+      },
+      {
+        name: "Isaac Aboah",
+        title: "Founder and Executive Director",
+        org: "Young Africans Research Academy",
+        role: "Speaker",
+        session: "Crypto Panel",
+        topic: TOPIC_WORK,
+        src: "/speakers/isaac-aboah.webp",
+        image: "cutout",
+      },
+      {
+        name: "Peter Adetor",
+        title: "International Trade Advisor, AfCFTA Champion and SME Development Specialist",
+        org: "ASSETS Africa",
+        role: "Speaker",
+        session: "Small Talk",
+        topic:
+          "The Future of African SME Trade: Export Financing, Cross-Border Payments and Opportunities for Blockchain Innovation",
+        src: "/speakers/peter-adetor.webp",
+        image: "cutout",
+      },
+      {
+        name: "Norbert Dziwornu",
+        title: "Group Head, Innovation & Strategy",
+        org: "One Africa Markets",
+        role: "Speaker",
+        session: "Workshop",
+        topic: TOPIC_TRADE_FINANCE,
+        src: "/speakers/norbert-dziwornu.webp",
+        image: "cutout",
+      },
+      {
+        name: "Muntala Piniyini Shaibu",
+        title: "CEO",
+        org: "Yield Paper",
+        role: "Facilitator",
+        session: "Workshop",
+        topic: TOPIC_TRADE_FINANCE,
+        src: "/speakers/muntala-piniyini-shaibu.webp",
+        image: "cutout",
+      },
+      {
+        name: "Baah Kusi",
+        title: "Blockchain & AI Engineer",
+        role: "Instructor",
+        session: "Workshop",
+        topic:
+          "Building on Blockchain: Smart Contracts, Blockchain Architecture and Web3 Development Tools",
+        src: "/speakers/baah-kusi.webp",
+        image: "cutout",
+      },
+      {
+        name: "Emmanuel Kusi",
+        title: "Co-founder",
+        org: "SikaDesk",
+        role: "Speaker",
+        session: "Workshop",
+        topic: `Product demonstration of SikaDesk, and ${TOPIC_TRADE_FINANCE}`,
+        src: "/speakers/emmanuel-kusi.webp",
+        image: "cutout",
+      },
+    ],
+  },
+  {
+    title: "Startup product demos",
+    speakers: [
+      {
+        name: "Anthony K. Kumako",
+        title: "Founder",
+        org: "BlockFinaX, FX hedging infrastructure for global trade",
+        role: "Product Demo",
+        session: "Product Demo",
+        topic: "Startup and product spotlight",
+        src: "/speakers/anthony-kumako.webp",
+        image: "photo",
+      },
+      {
+        name: "Sahabia",
+        title: "CEO",
+        org: "SYMLYT",
+        role: "Product Demo",
+        session: "Product Demo",
+        topic: "Startup and product spotlight",
+        src: "/speakers/sahabia.webp",
+        image: "photo",
+      },
+      {
+        name: "Ryan Nii Akwei Brown",
+        title: "CEO",
+        org: "Hopeum",
+        role: "Product Demo",
+        session: "Product Demo",
+        topic: "Startup and product spotlight",
+        src: "/speakers/ryan-nii-akwei-brown.webp",
+        image: "photo",
       },
     ],
   },
