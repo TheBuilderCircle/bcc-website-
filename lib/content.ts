@@ -8,6 +8,7 @@ export const navItems: NavItem[] = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   // { label: "Experience", anchor: "experiences" },
+  { label: "Programme", href: "/programme" },
   { label: "Speakers", href: "/speakers" },
   { label: "Partners", href: "/partners" },
 ];
@@ -166,6 +167,7 @@ export const footerColumns = {
     { label: "Home", href: "/" },
     { label: "About", href: "/about" },
     { label: "Experience", anchor: "experiences" },
+    { label: "Programme", href: "/programme" },
     { label: "Speakers", href: "/speakers" },
     { label: "Partner", href: "/partners" },
     { label: "Register", href: "/register" },
@@ -635,6 +637,15 @@ export const speakerGroups: SpeakerGroup[] = [
         session: "Crypto Panel",
         topic: TOPIC_CRYPTO,
         src: "/speakers/emmanuel-aidoo.webp",
+        image: "cutout",
+      },
+      {
+        name: "Crypto Popo",
+        title: "Panelist",
+        role: "Speaker",
+        session: "Crypto Panel",
+        topic: TOPIC_CRYPTO,
+        src: "/speakers/crypto-popo.webp",
         image: "cutout",
       },
       {

@@ -11,6 +11,7 @@ export const speakerFaces: Record<string, FaceBox> = {
   "/speakers/baah-kusi.webp": { ar: 0.6222, cx: 0.4789, cy: 0.1538, fw: 0.2598 },
   "/speakers/benjamin-anderson.webp": { ar: 0.8744, cx: 0.5040, cy: 0.2728, fw: 0.3687 },
   "/speakers/carlos-amoako.webp": { ar: 0.6600, cx: 0.3764, cy: 0.2159, fw: 0.3662 },
+  "/speakers/crypto-popo.webp": { ar: 1.1701, cx: 0.4685, cy: 0.3313, fw: 0.3074 },
   "/speakers/delali-kwasi-dake.webp": { ar: 0.8108, cx: 0.4742, cy: 0.2650, fw: 0.4189 },
   "/speakers/derek-kweku-degbe.webp": { ar: 0.7511, cx: 0.4626, cy: 0.2663, fw: 0.3118 },
   "/speakers/elorm-ofori.webp": { ar: 1.0000, cx: 0.4997, cy: 0.3016, fw: 0.3035 },
