@@ -90,11 +90,6 @@ export const programme: ProgrammeSegment[] = [
         text: "Keynote 1: The Evolution of Finance, from Traditional Banking to Digital Assets",
         who: "Philip Kwaw Sebuabe, Bank of Ghana",
       },
-      {
-        time: "9:25",
-        text: "Keynote 2: Ghana's Digital Asset Economy: Opportunities for Innovation and Adoption",
-        who: "Gillian Darko, Circle",
-      },
       { time: "9:35", text: "Keynote reflections, transition and audience engagement", who: "MC" },
     ],
   },
