@@ -481,6 +481,13 @@ export const partnerGroups: PartnerGroup[] = [
     title: "Community partners",
     partners: [
       {
+        name: "Hopeum",
+        type: "Community Partner",
+        src: "/partners/community/hopeum.png",
+        tone: "dark",
+        fit: "wide",
+      },
+      {
         name: "Griot Community",
         type: "Community Partner",
         src: "/partners/community/griot-community.png",
@@ -528,13 +535,6 @@ export const partnerGroups: PartnerGroup[] = [
         src: "/partners/community/clifford-scott.jpg",
         tone: "dark",
         fit: "badge",
-      },
-      {
-        name: "Hopeum",
-        type: "Community Partner",
-        src: "/partners/community/hopeum.png",
-        tone: "dark",
-        fit: "wide",
       },
       {
         name: "Crypto Focus",
