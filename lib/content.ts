@@ -785,7 +785,7 @@ export const speakerGroups: SpeakerGroup[] = [
       {
         name: "Suhuyini Hussein",
         title: "CEO",
-        org: "SusuBox",
+        org: "KayabaLabs",
         role: "Moderator",
         session: "Blockchain Panel",
         topic: TOPIC_WORK,
