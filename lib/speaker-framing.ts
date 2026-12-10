@@ -20,6 +20,7 @@ export const speakerFaces: Record<string, FaceBox> = {
   "/speakers/elisha-owusu-akyaw.webp": { ar: 0.6667, cx: 0.4700, cy: 0.2500, fw: 0.2700 },
   "/speakers/isaac-aboah.webp": { ar: 0.7144, cx: 0.5393, cy: 0.2115, fw: 0.3131 },
   "/speakers/joseph-kwesi-mills.webp": { ar: 0.8711, cx: 0.5415, cy: 0.2934, fw: 0.3863 },
+  "/speakers/kaleel.webp": { ar: 0.6667, cx: 0.5050, cy: 0.3794, fw: 0.3100 },
   "/speakers/joojo-ocran.webp": { ar: 0.6667, cx: 0.5500, cy: 0.4000, fw: 0.3800 },
   "/speakers/jovells-appiah.webp": { ar: 1.1139, cx: 0.4916, cy: 0.4678, fw: 0.4211 },
   "/speakers/muntala-piniyini-shaibu.webp": { ar: 1.2335, cx: 0.4804, cy: 0.3841, fw: 0.3621 },

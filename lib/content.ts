@@ -246,7 +246,7 @@ export const officialGroup: PartnerGroup = {
     },
     {
       name: "Sikadesk",
-      type: "Official Partner",
+      type: "Official Sponsor",
       description: [
         "Sikadesk co-founder Emmanuel Kusi joins the Trade Finance and Tokenization workshop at BCCG 2026 with a product demonstration of Sikadesk.",
       ],
@@ -256,7 +256,7 @@ export const officialGroup: PartnerGroup = {
     },
     {
       name: "Dunia Connect",
-      type: "Official Networking Partner",
+      type: "Official Sponsor",
       src: "/partners/official/dunia-connect.png",
       tone: "light",
       fit: "wide",
@@ -906,6 +906,16 @@ export const speakerGroups: SpeakerGroup[] = [
         session: "Product Demo",
         topic: "Startup and product spotlight",
         src: "/speakers/sahabia.webp",
+        image: "photo",
+      },
+      {
+        name: "Kaleel",
+        title: "Co-founder",
+        org: "Morapay",
+        role: "Product Demo",
+        session: "Product Demo",
+        topic: "Startup and product spotlight",
+        src: "/speakers/kaleel.webp",
         image: "photo",
       },
       {
