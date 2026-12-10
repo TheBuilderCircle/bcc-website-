@@ -689,6 +689,13 @@ export const speakerGroups: SpeakerGroup[] = [
         image: "cutout",
       },
       {
+        name: "Hon. Seth E. Terkper",
+        title: "Presidential Advisor on Economy",
+        role: "Keynote Speaker",
+        src: "/speakers/seth-terkper.webp",
+        image: "photo",
+      },
+      {
         name: "Angela Akua Asante",
         title: "Emcee",
         role: "MC",

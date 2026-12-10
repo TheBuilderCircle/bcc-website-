@@ -3,6 +3,7 @@ import SiteNav from "@/components/layout/SiteNav";
 import SiteFooter from "@/components/layout/SiteFooter";
 import StayConnectedBand from "@/components/layout/StayConnectedBand";
 import AboutHero from "@/components/sections/about/AboutHero";
+import AtAGlance from "@/components/sections/about/AtAGlance";
 import ConvenedBy from "@/components/sections/about/ConvenedBy";
 
 export const metadata: Metadata = {
@@ -18,6 +19,7 @@ export default function AboutPage() {
         <AboutHero />
         <SiteNav />
       </div>
+      <AtAGlance />
       <ConvenedBy />
       <StayConnectedBand />
       <SiteFooter />
