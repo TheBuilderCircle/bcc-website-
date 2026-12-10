@@ -398,6 +398,20 @@ export const partnerGroups: PartnerGroup[] = [
     title: "Media partners",
     partners: [
       {
+        name: "Kweku Tech",
+        type: "Media Partner",
+        role: "Official Photography, Videography & Livestream Production Partner",
+        description: [
+          "Kweku Tech is a Ghana-based technology media and creative production company specialising in photography, videography, livestreaming and digital storytelling. Through high-quality visual content and event coverage, the company documents and amplifies innovation, entrepreneurship and developments across Africa's technology ecosystem, connecting innovators, businesses and communities through compelling media experiences.",
+        ],
+        links: {
+          linkedin: "https://www.linkedin.com/company/kwekutech",
+          x: "https://x.com/kwekutech",
+        },
+        src: "/partners/media/kweku-tech.png",
+        tone: "light",
+      },
+      {
         name: "Norvan Reports",
         type: "Media Partner",
         src: "/partners/media/norvan-reports.jpg",
@@ -434,20 +448,6 @@ export const partnerGroups: PartnerGroup[] = [
         src: "/partners/media/casuum.jpeg",
         tone: "cream",
         fit: "wide",
-      },
-      {
-        name: "Kweku Tech",
-        type: "Media Partner",
-        role: "Official Photography, Videography & Livestream Production Partner",
-        description: [
-          "Kweku Tech is a Ghana-based technology media and creative production company specialising in photography, videography, livestreaming and digital storytelling. Through high-quality visual content and event coverage, the company documents and amplifies innovation, entrepreneurship and developments across Africa's technology ecosystem, connecting innovators, businesses and communities through compelling media experiences.",
-        ],
-        links: {
-          linkedin: "https://www.linkedin.com/company/kwekutech",
-          x: "https://x.com/kwekutech",
-        },
-        src: "/partners/media/kweku-tech.png",
-        tone: "light",
       },
       {
         name: "Bulbling247",
