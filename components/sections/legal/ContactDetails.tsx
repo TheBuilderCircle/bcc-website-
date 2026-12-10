@@ -3,6 +3,7 @@ import Button from "@/components/ui/Button";
 import { footerColumns } from "@/lib/content";
 import { operator } from "@/lib/legal";
 import { linkClass } from "@/components/sections/legal/Inline";
+import SocialIcon, { isSocialName } from "@/components/ui/SocialIcon";
 
 const enquiries = [
   { label: "Attend as a delegate", type: "delegate" },
@@ -79,8 +80,9 @@ export default function ContactDetails() {
                     href={item.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className={linkClass}
+                    className={`${linkClass} inline-flex items-center gap-2.5 no-underline hover:underline`}
                   >
+                    {isSocialName(item.label) && <SocialIcon name={item.label} className="h-5 w-5" />}
                     {item.label}
                   </a>
                 </li>
