@@ -50,18 +50,23 @@ export default function Hero() {
         <div className="flex flex-col items-center gap-2 text-center">
           <span className="font-space-grotesk text-xl font-medium leading-tight text-white sm:text-2xl md:text-3xl lg:text-hero">
             11 December 2026
-            <span className="hidden sm:inline"> - </span>
-        
+            <span className="hidden sm:inline">&nbsp;</span>
             <span className="block sm:inline">
               <HighlightedWord tone="blue">
                 <a
                   href="https://maps.app.goo.gl/AkwNTJ3FVbYZuWQB8"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 transition-opacity hover:opacity-80"
-                  aria-label="View Ghana Shippers Authority on Google Maps"
+                  className="group inline-flex cursor-pointer items-center gap-2 underline decoration-white/40 decoration-1 underline-offset-[6px] transition-[text-decoration-color] hover:decoration-white focus-visible:rounded-sm focus-visible:ring-2 focus-visible:ring-white focus-visible:outline-none"
+                  aria-label="View Ghana Shippers Authority on Google Maps (opens in a new tab)"
                 >
                   📍 Ghana Shippers Authority, Accra Ghana
+                  <span
+                    aria-hidden
+                    className="text-[0.7em] leading-none transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                  >
+                    &#8599;
+                  </span>
                 </a>
               </HighlightedWord>
             </span>

@@ -14,10 +14,13 @@ export default function PartnerTile({
   className = "",
   sizes,
   decorative = false,
+  caption,
 }: {
   partner: Partner;
   className?: string;
   sizes: string;
+  /** Small label under the logo, e.g. "Official Sponsor". */
+  caption?: string;
   /** A duplicate copy in the looping marquee: hidden from assistive tech and the
    * tab order (the first copy is the one keyboard users reach), still clickable. */
   decorative?: boolean;
@@ -38,13 +41,27 @@ export default function PartnerTile({
         aria-haspopup="dialog"
         className="absolute inset-0 cursor-pointer overflow-hidden rounded-panel focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-inset focus-visible:outline-none"
       >
-        <Image
-          src={partner.src}
-          alt=""
-          fill
-          sizes={sizes}
-          className={`object-contain ${fitPadding[partner.fit ?? "default"]}`}
-        />
+        {(() => {
+          const logo = (
+            <Image
+              src={partner.src}
+              alt=""
+              fill
+              sizes={sizes}
+              className={`object-contain ${fitPadding[partner.fit ?? "default"]}`}
+            />
+          );
+          return caption ? <span className="absolute inset-x-0 top-0 bottom-9">{logo}</span> : logo;
+        })()}
+        {caption && (
+          <span
+            className={`absolute inset-x-3 bottom-3 text-center font-space-grotesk text-chip font-medium ${
+              partner.tone === "dark" ? "text-muted" : "text-muted-on-light"
+            }`}
+          >
+            {caption}
+          </span>
+        )}
         <span
           aria-hidden
           className="absolute top-2.5 right-2.5 flex h-7 w-7 items-center justify-center rounded-pill bg-accent text-base leading-none font-medium text-white opacity-0 transition-opacity duration-200 group-hover:opacity-100 group-focus-within:opacity-100"

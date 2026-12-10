@@ -1,6 +1,6 @@
 import Link from "next/link";
 import PartnerTile from "@/components/ui/PartnerTile";
-import { partnerGroups, type Partner } from "@/lib/content";
+import { officialGroup, partnerGroups, type Partner } from "@/lib/content";
 
 /** Copies of a logo set in each track. The track slides left by exactly one set
  * per loop, so the copies must cover the widest screen plus one set. */
@@ -105,7 +105,8 @@ function Row({
  * lines. A long list loops (pausing on hover, still for reduced-motion users);
  * a short one sits still. The full wall lives at /partners. */
 export default function PartnerMarquee() {
-  const [institutional, media] = partnerGroups;
+  // The official sponsors have their own section on the home page, so skip them here.
+  const [institutional, media] = partnerGroups.filter((g) => g !== officialGroup);
 
   return (
     <section id="our-partners" className="relative bg-page py-24">

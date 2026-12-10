@@ -171,6 +171,8 @@ export const footerColumns = {
     { label: "Speakers", href: "/speakers" },
     { label: "Partner", href: "/partners" },
     { label: "Register", href: "/register" },
+    { label: "FAQ", href: "/faq" },
+    { label: "Contact", href: "/contact" },
   ] as NavItem[],
   connect: [
     { label: "X", href: "https://x.com/BCC_Ghana" },
@@ -180,6 +182,9 @@ export const footerColumns = {
 };
 
 export type PartnerType =
+  | "Official Sponsor"
+  | "Official Partner"
+  | "Official Networking Partner"
   | "Institutional Partner"
   | "Strategic Partner"
   | "Media Partner"
@@ -216,8 +221,52 @@ export type PartnerGroup = {
   partners: Partner[];
 };
 
+/** The official sponsors and partners, from the "OFFICIAL PARTNERS" Drive folder (each
+ * logo is cropped from its announcement graphic). Shown first on /partners and right
+ * after the date card on the home page. Sponsors come before partners. */
+export const officialGroup: PartnerGroup = {
+  title: "Official sponsors & partners",
+  partners: [
+    {
+      name: "Stellar",
+      type: "Official Sponsor",
+      description: [
+        "Stellar takes the partner stage at BCCG 2026 with a presentation on blockchain infrastructure, innovation and ecosystem applications, delivered by Joojo Ocran, Africa Lead, Business Development at Stellar Development Foundation.",
+      ],
+      src: "/partners/official/stellar.png",
+      tone: "light",
+      fit: "wide",
+    },
+    {
+      name: "Vaulta Digital Assets",
+      type: "Official Sponsor",
+      src: "/partners/official/vaulta.png",
+      tone: "light",
+      fit: "wide",
+    },
+    {
+      name: "Sikadesk",
+      type: "Official Sponsor",
+      description: [
+        "Sikadesk co-founder Emmanuel Kusi joins the Trade Finance and Tokenization workshop at BCCG 2026 with a product demonstration of Sikadesk.",
+      ],
+      src: "/partners/official/sikadesk.png",
+      tone: "light",
+      fit: "wide",
+    },
+    {
+      name: "Dunia Connect",
+      type: "Official Sponsor",
+      src: "/partners/official/dunia-connect.png",
+      tone: "light",
+      fit: "wide",
+    },
+  ],
+};
+
 /** Partner details come from the "BCC Speaker & Partner Assets" sheet (Partners tab). */
 export const partnerGroups: PartnerGroup[] = [
+  officialGroup,
   {
     title: "Institutional partners",
     partners: [
@@ -398,6 +447,20 @@ export const partnerGroups: PartnerGroup[] = [
     title: "Media partners",
     partners: [
       {
+        name: "Kweku Tech",
+        type: "Media Partner",
+        role: "Official Photography, Videography & Livestream Production Partner",
+        description: [
+          "Kweku Tech is a Ghana-based technology media and creative production company specialising in photography, videography, livestreaming and digital storytelling. Through high-quality visual content and event coverage, the company documents and amplifies innovation, entrepreneurship and developments across Africa's technology ecosystem, connecting innovators, businesses and communities through compelling media experiences.",
+        ],
+        links: {
+          linkedin: "https://www.linkedin.com/company/kwekutech",
+          x: "https://x.com/kwekutech",
+        },
+        src: "/partners/media/kweku-tech.png",
+        tone: "light",
+      },
+      {
         name: "Norvan Reports",
         type: "Media Partner",
         src: "/partners/media/norvan-reports.jpg",
@@ -436,20 +499,6 @@ export const partnerGroups: PartnerGroup[] = [
         fit: "wide",
       },
       {
-        name: "Kweku Tech",
-        type: "Media Partner",
-        role: "Official Photography, Videography & Livestream Production Partner",
-        description: [
-          "Kweku Tech is a Ghana-based technology media and creative production company specialising in photography, videography, livestreaming and digital storytelling. Through high-quality visual content and event coverage, the company documents and amplifies innovation, entrepreneurship and developments across Africa's technology ecosystem, connecting innovators, businesses and communities through compelling media experiences.",
-        ],
-        links: {
-          linkedin: "https://www.linkedin.com/company/kwekutech",
-          x: "https://x.com/kwekutech",
-        },
-        src: "/partners/media/kweku-tech.png",
-        tone: "light",
-      },
-      {
         name: "Bulbling247",
         type: "Media Partner",
         src: "/partners/media/bulbling247.png",
@@ -480,6 +529,13 @@ export const partnerGroups: PartnerGroup[] = [
   {
     title: "Community partners",
     partners: [
+      {
+        name: "Hopeum",
+        type: "Community Partner",
+        src: "/partners/community/hopeum.png",
+        tone: "dark",
+        fit: "wide",
+      },
       {
         name: "Griot Community",
         type: "Community Partner",
@@ -527,6 +583,55 @@ export const partnerGroups: PartnerGroup[] = [
         type: "Community Partner",
         src: "/partners/community/clifford-scott.jpg",
         tone: "dark",
+        fit: "badge",
+      },
+      {
+        name: "Crypto Focus",
+        type: "Community Partner",
+        src: "/partners/community/crypto-focus.png",
+        tone: "dark",
+        fit: "badge",
+      },
+      {
+        name: "CINA (Crypto Investors Network Africa)",
+        type: "Community Partner",
+        src: "/partners/community/cina.png",
+        tone: "light",
+        fit: "wide",
+      },
+      {
+        name: "The Digital College",
+        type: "Community Partner",
+        src: "/partners/community/the-digital-college.png",
+        tone: "light",
+        fit: "badge",
+      },
+      {
+        name: "Decrypting Crypto",
+        type: "Community Partner",
+        src: "/partners/community/decrypting-crypto.jpg",
+        tone: "dark",
+        fit: "badge",
+      },
+      {
+        name: "Chosen Fintech",
+        type: "Community Partner",
+        src: "/partners/community/chosen-fintech.jpg",
+        tone: "light",
+        fit: "badge",
+      },
+      {
+        name: "beTech Connected",
+        type: "Community Partner",
+        src: "/partners/community/betech-connected.png",
+        tone: "light",
+        fit: "wide",
+      },
+      {
+        name: "GhanaOnChain",
+        type: "Community Partner",
+        src: "/partners/community/ghanaonchain.jpg",
+        tone: "light",
         fit: "badge",
       },
     ],
@@ -582,6 +687,13 @@ export const speakerGroups: SpeakerGroup[] = [
         topic: "The Evolution of Finance: From Traditional Banking to Digital Assets",
         src: "/speakers/philip-kwaw-sebuabe.webp",
         image: "cutout",
+      },
+      {
+        name: "Hon. Seth E. Terkper",
+        title: "Presidential Advisor on Economy",
+        role: "Keynote Speaker",
+        src: "/speakers/seth-terkper.webp",
+        image: "photo",
       },
       {
         name: "Angela Akua Asante",
@@ -678,7 +790,8 @@ export const speakerGroups: SpeakerGroup[] = [
       },
       {
         name: "Prof. Delali Kwasi Dake",
-        title: "Associate Professor of Computing and Information Technology",
+        title: "Vice Dean, Faculty of Science Education",
+        org: "University of Education, Winneba",
         role: "Speaker",
         session: "Blockchain Panel",
         topic: TOPIC_WORK,
@@ -715,6 +828,16 @@ export const speakerGroups: SpeakerGroup[] = [
           "The Future of African SME Trade: Export Financing, Cross-Border Payments and Opportunities for Blockchain Innovation",
         src: "/speakers/peter-adetor.webp",
         image: "cutout",
+      },
+      {
+        name: "Joojo Ocran",
+        title: "Africa Lead, Business Development",
+        org: "Stellar Development Foundation",
+        role: "Speaker",
+        session: "Small Talk",
+        topic: "Sponsor talk: Stellar",
+        src: "/speakers/joojo-ocran.webp",
+        image: "photo",
       },
       {
         name: "Norbert Dziwornu",
@@ -756,6 +879,17 @@ export const speakerGroups: SpeakerGroup[] = [
         src: "/speakers/emmanuel-kusi.webp",
         image: "cutout",
       },
+      {
+        name: "Elisha Owusu Akyaw",
+        title: "Marketing Analyst (Africa)",
+        org: "Blockchain.com",
+        role: "Speaker",
+        session: "Workshop",
+        topic:
+          "Understanding the Digital Asset Economy: practical demonstration of digital assets, wallets and transactions",
+        src: "/speakers/elisha-owusu-akyaw.webp",
+        image: "photo",
+      },
     ],
   },
   {
@@ -779,6 +913,16 @@ export const speakerGroups: SpeakerGroup[] = [
         session: "Product Demo",
         topic: "Startup and product spotlight",
         src: "/speakers/sahabia.webp",
+        image: "photo",
+      },
+      {
+        name: "Kaleel",
+        title: "Co-founder",
+        org: "Morapay",
+        role: "Product Demo",
+        session: "Product Demo",
+        topic: "Startup and product spotlight",
+        src: "/speakers/kaleel.webp",
         image: "photo",
       },
       {
