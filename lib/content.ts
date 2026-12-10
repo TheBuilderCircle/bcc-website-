@@ -171,6 +171,8 @@ export const footerColumns = {
     { label: "Speakers", href: "/speakers" },
     { label: "Partner", href: "/partners" },
     { label: "Register", href: "/register" },
+    { label: "FAQ", href: "/faq" },
+    { label: "Contact", href: "/contact" },
   ] as NavItem[],
   connect: [
     { label: "X", href: "https://x.com/BCC_Ghana" },
