@@ -18,19 +18,21 @@ export const speakerFaces: Record<string, FaceBox> = {
   "/speakers/emmanuel-aidoo.webp": { ar: 0.9222, cx: 0.4757, cy: 0.2523, fw: 0.3174 },
   "/speakers/emmanuel-kusi.webp": { ar: 0.9789, cx: 0.4508, cy: 0.3215, fw: 0.3560 },
   "/speakers/elisha-owusu-akyaw.webp": { ar: 0.6667, cx: 0.4700, cy: 0.2500, fw: 0.2700 },
+  "/speakers/francis-owusu-mensah.webp": { ar: 1.0000, cx: 0.5180, cy: 0.3250, fw: 0.2400 },
   "/speakers/isaac-aboah.webp": { ar: 0.7144, cx: 0.5393, cy: 0.2115, fw: 0.3131 },
   "/speakers/joseph-kwesi-mills.webp": { ar: 0.8711, cx: 0.5415, cy: 0.2934, fw: 0.3863 },
   "/speakers/kaleel.webp": { ar: 0.6667, cx: 0.5050, cy: 0.3794, fw: 0.3100 },
   "/speakers/joojo-ocran.webp": { ar: 0.6667, cx: 0.5500, cy: 0.4000, fw: 0.3800 },
   "/speakers/jovells-appiah.webp": { ar: 1.1139, cx: 0.4916, cy: 0.4678, fw: 0.4211 },
+  "/speakers/kwame-stalwart.webp": { ar: 0.8195, cx: 0.4780, cy: 0.2640, fw: 0.3300 },
   "/speakers/muntala-piniyini-shaibu.webp": { ar: 1.2335, cx: 0.4804, cy: 0.3841, fw: 0.3621 },
   "/speakers/nathaniel-dwamena.webp": { ar: 0.3989, cx: 0.4510, cy: 0.1215, fw: 0.3388 },
   "/speakers/norbert-dziwornu.webp": { ar: 0.7778, cx: 0.4439, cy: 0.3638, fw: 0.4980 },
   "/speakers/peter-adetor.webp": { ar: 0.8056, cx: 0.5026, cy: 0.2057, fw: 0.3044 },
+  "/speakers/peter-ayea-okai.webp": { ar: 0.9140, cx: 0.4750, cy: 0.2900, fw: 0.2900 },
   "/speakers/philip-kwaw-sebuabe.webp": { ar: 0.5067, cx: 0.4535, cy: 0.1301, fw: 0.3423 },
   "/speakers/ryan-nii-akwei-brown.webp": { ar: 0.6667, cx: 0.4610, cy: 0.4477, fw: 0.4911 },
   "/speakers/seth-terkper.webp": { ar: 0.9577, cx: 0.5120, cy: 0.3600, fw: 0.4000 },
-  "/speakers/sahabia.webp": { ar: 0.9700, cx: 0.4480, cy: 0.3230, fw: 0.3423 },
 };
 
 /** Card is 4:5, so in card-width units it is 1 wide and 1.25 tall. */
