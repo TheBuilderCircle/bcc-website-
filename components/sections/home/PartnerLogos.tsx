@@ -1,5 +1,5 @@
 import PartnerTile from "@/components/ui/PartnerTile";
-import { partnerGroups } from "@/lib/content";
+import { officialGroup, partnerGroups } from "@/lib/content";
 
 /** Columns on large screens: pick the one that fills every row (4 or 3) so no
  * lone tile is left on the last line; anything else falls back to 4. */
@@ -29,6 +29,7 @@ export default function PartnerLogos() {
                   <PartnerTile
                     key={partner.name}
                     partner={partner}
+                    caption={group === officialGroup ? partner.type : undefined}
                     sizes="(min-width: 1024px) 360px, (min-width: 640px) 33vw, 50vw"
                     className="h-40 w-[calc((100%_-_1rem)/2)] sm:h-44 sm:w-[calc((100%_-_2rem)/3)] lg:w-[calc((100%_-_1rem_*_(var(--cols)_-_1))/var(--cols))]"
                   />

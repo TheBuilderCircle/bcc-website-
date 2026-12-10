@@ -182,6 +182,9 @@ export const footerColumns = {
 };
 
 export type PartnerType =
+  | "Official Sponsor"
+  | "Official Partner"
+  | "Official Networking Partner"
   | "Institutional Partner"
   | "Strategic Partner"
   | "Media Partner"
@@ -218,8 +221,52 @@ export type PartnerGroup = {
   partners: Partner[];
 };
 
+/** The official sponsors and partners, from the "OFFICIAL PARTNERS" Drive folder (each
+ * logo is cropped from its announcement graphic). Shown first on /partners and right
+ * after the date card on the home page. Sponsors come before partners. */
+export const officialGroup: PartnerGroup = {
+  title: "Official sponsors & partners",
+  partners: [
+    {
+      name: "Stellar",
+      type: "Official Sponsor",
+      description: [
+        "Stellar takes the partner stage at BCCG 2026 with a presentation on blockchain infrastructure, innovation and ecosystem applications, delivered by Joojo Ocran, Africa Lead, Business Development at Stellar Development Foundation.",
+      ],
+      src: "/partners/official/stellar.png",
+      tone: "light",
+      fit: "wide",
+    },
+    {
+      name: "Vaulta Digital Assets",
+      type: "Official Sponsor",
+      src: "/partners/official/vaulta.png",
+      tone: "light",
+      fit: "wide",
+    },
+    {
+      name: "Sikadesk",
+      type: "Official Partner",
+      description: [
+        "Sikadesk co-founder Emmanuel Kusi joins the Trade Finance and Tokenization workshop at BCCG 2026 with a product demonstration of Sikadesk.",
+      ],
+      src: "/partners/official/sikadesk.png",
+      tone: "light",
+      fit: "wide",
+    },
+    {
+      name: "Dunia Connect",
+      type: "Official Networking Partner",
+      src: "/partners/official/dunia-connect.png",
+      tone: "light",
+      fit: "wide",
+    },
+  ],
+};
+
 /** Partner details come from the "BCC Speaker & Partner Assets" sheet (Partners tab). */
 export const partnerGroups: PartnerGroup[] = [
+  officialGroup,
   {
     title: "Institutional partners",
     partners: [

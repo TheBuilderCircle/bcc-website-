@@ -1,5 +1,6 @@
 import PhotoStrip from "./PhotoStrip";
 import DateCard from "./DateCard";
+import OfficialPartners from "./OfficialPartners";
 
 export default function Statement() {
   return (
@@ -18,6 +19,7 @@ export default function Statement() {
       <div className="relative px-6">
         <DateCard />
       </div>
+      <OfficialPartners />
     </section>
   );
 }
