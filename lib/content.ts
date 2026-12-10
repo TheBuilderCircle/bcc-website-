@@ -783,6 +783,16 @@ export const speakerGroups: SpeakerGroup[] = [
         image: "cutout",
       },
       {
+        name: "Suhuyini Hussein",
+        title: "CEO",
+        org: "SusuBox",
+        role: "Moderator",
+        session: "Blockchain Panel",
+        topic: TOPIC_WORK,
+        src: "/speakers/suhuyini-hussein.webp",
+        image: "photo",
+      },
+      {
         name: "Elorm Ofori",
         title: "Product Manager",
         role: "Moderator",

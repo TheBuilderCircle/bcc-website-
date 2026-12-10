@@ -33,6 +33,7 @@ export const speakerFaces: Record<string, FaceBox> = {
   "/speakers/philip-kwaw-sebuabe.webp": { ar: 0.5067, cx: 0.4535, cy: 0.1301, fw: 0.3423 },
   "/speakers/ryan-nii-akwei-brown.webp": { ar: 0.6667, cx: 0.4610, cy: 0.4477, fw: 0.4911 },
   "/speakers/seth-terkper.webp": { ar: 0.9577, cx: 0.5120, cy: 0.3600, fw: 0.4000 },
+  "/speakers/suhuyini-hussein.webp": { ar: 0.7484, cx: 0.5060, cy: 0.3600, fw: 0.3900 },
 };
 
 /** Card is 4:5, so in card-width units it is 1 wide and 1.25 tall. */
